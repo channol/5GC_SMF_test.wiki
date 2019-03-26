@@ -1,10 +1,10 @@
-一、安装docker
+# 安装docker
 1.首先需要在任意一台ubuntu设备上安装docker，可以通过172.0.5.75来安装，有两个命令：
 curl -s 172.0.5.75/tools/installer/docker/ubuntu/trusty/ | bash
 curl -s 172.0.5.75/tools/installer/docker/ | sh
 第二个命令是升级版，可以自动识别系统版本，建议使用第二个命令
  
-2.修改/etc/hosts，用于从美国gitlab下载docker镜像
+# 修改/etc/hosts，用于从美国gitlab下载docker镜像
 增加以下几行
 50.206.125.231  gitlab.casa-systems.com
 50.206.125.231  *.gitlab.casa-systems.com
@@ -17,7 +17,7 @@ C:\Windows\System32\drivers\etc\hosts
 50.206.125.231  *.gitlab.casa-systems.com
 50.206.125.231  registry.gitlab.casa-systems.com
  
-3.把certs.d.zip解压释放到/etc/docker（很重要，里面放着证书，没有就连不上gitlab）
+# 把certs.d.zip解压释放到/etc/docker（很重要，里面放着证书，没有就连不上gitlab）
 root@CASA-MOBILE:/etc/docker# ll
 total 32
 drwx------   3 root root  4096 Oct 10 09:12 ./
