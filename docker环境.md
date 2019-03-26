@@ -26,7 +26,7 @@
 `50.206.125.231  registry.gitlab.casa-systems.com`
  
 
-#证书
+# 证书
 把certs.d.zip解压释放到/etc/docker（很重要，里面放着证书，没有就连不上gitlab）
 
 `root@CASA-MOBILE:/etc/docker# ll`
