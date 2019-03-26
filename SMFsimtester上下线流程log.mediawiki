@@ -1,3 +1,4 @@
+
 received  SMFSIMMGMT_EvntType_Req
     action:CreateContext
     start_supi:12345678901234
@@ -5,27 +6,50 @@ received  SMFSIMMGMT_EvntType_Req
     dnn:2935387048
 ==================================
 AMF SEND CC REQ               : 1
+
 UDM RECV REG REQ              : 1
+
 UDM SEND REG RSP              : 1
+
 UDM RECV GET DATA REQ         : 1
+
 UDM SEND GET DATA RSP         : 1
+
 UDM RECV SUBS REQ             : 1
+
 UDM SEND SUBS RSP             : 1
+
 AMF RECV CC RSP               : 1
+
 PCF RECV CREATE POLICY REQ    : 1
+
 PCF SEND CREATE POLICY RSP    : 1
+
 PCF RECV UPDATE POLICY REQ    : 1
+
 PCF SEND UPDATE POLICY RSP    : 1
+
 UPF RECV ESTB REQ             : 1
+
 UPF SEND ESTB RSP             : 1
+
 AMF RECV N1N2T REQ            : 1
+
 AMF SEND N1N2T RSP            : 1
+
 AMF SEND UC REQ               : 1
+
 UPF RECV MOD REQ              : 1
+
 UPF SEND MOD RSP              : 1
+
 CHF RECV CREATE CHD REQ       : 1
+
 CHF SEND CREATE CHD RSP       : 1
+
 AMF RECV UC RSP               : 1
+
+
 
 received  SMFSIMMGMT_EvntType_Req
     action:ReleaseContext
@@ -34,15 +58,27 @@ received  SMFSIMMGMT_EvntType_Req
     dnn:2935387048
 ==================================
 AMF SEND RC REQ               : 1
+
 UPF RECV REL REQ              : 1
+
 UPF SEND REL RSP              : 1
+
 AMF RECV RC RSP               : 1
+
 UDM RECV DEREG REQ            : 1
+
 UDM SEND DEREG RSP            : 1
+
 UDM RECV UNSUBS REQ           : 1
+
 UDM SEND UNSUBS RSP           : 1
+
 PCF RECV DELETE POLICY REQ    : 1
+
 PCF SEND DELETE POLICY RSP    : 1
+
 CHF RECV RELEASE CHD REQ      : 1
+
 CHF SEND RELEASE CHD RSP      : 1
+
 
