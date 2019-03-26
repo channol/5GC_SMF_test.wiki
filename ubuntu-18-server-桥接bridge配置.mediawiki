@@ -1,4 +1,5 @@
 目录为：/etc/netplan/*.yml
+启动命令：sudo netplan apply
 # This file describes the network interfaces available on your system
 # For more information, see netplan(5).
 network:
