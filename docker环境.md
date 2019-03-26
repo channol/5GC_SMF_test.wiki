@@ -46,4 +46,14 @@
 
 `-rw-------   1 root root   244 Oct  9 16:13 key.json`
 
- 
+# 创建网络
+
+ 1.创建一个运行的网络环境 (当不使用创建网络环境时，容器默认桥接到docker 0 接口，这里根据自身的需求是否创建，如果不使用创建时 ，以下的 docker run 命令中可以将 --network test-nw 去掉)！！！！！
+
+Create network:
+
+`docker network create --driver=bridge --subnet=168.25.25.0/24 --gateway=168.25.25.1 test-nw`
+
+可以使用查看命令：
+
+`docker network ls`
