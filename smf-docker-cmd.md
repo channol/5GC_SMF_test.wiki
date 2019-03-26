@@ -18,6 +18,8 @@
 
 `docker build -t smfsm -f Dockerfile.tester .`
 
+## docker ip
 
+`docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' container_name`
 
 
