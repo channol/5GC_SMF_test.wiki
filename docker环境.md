@@ -57,3 +57,9 @@ Create network:
 可以使用查看命令：
 
 `docker network ls`
+
+# git pull指定项  
+`git pull `  
+`git checkout 159-wxy-smf-create-ue-fail`  
+`git pull`  
+`git submodule update --init`
