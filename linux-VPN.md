@@ -19,5 +19,4 @@ apt-get install ppp pptp-linux pptpd
         `route add -net 172.0.20.0/24 gw 172.16.0.1`
 
         `echo "$time start vpn connection" >> /var/log/vpn.log`
-
 `fi`
