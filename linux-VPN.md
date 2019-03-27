@@ -6,12 +6,12 @@ apt-get install ppp pptp-linux pptpd
 
 root@smfsm:~# cat pptpd.sh
 
-`#!/bin/bash`
-`ppp="$(ifconfig | grep ppp)"`
-`time="$(date)"`
-
-`if [ -z "$ppp" ]; then`
-        `pptpsetup --create vpn1 --server 172.0.11.230 --username root --password casa --start`
-        `route add -net 172.0.20.0/24 gw 172.16.0.1`
-        `echo "$time start vpn connection" >> /var/log/vpn.log`
+`#!/bin/bash`  
+`ppp="$(ifconfig | grep ppp)"`  
+`time="$(date)"`  
+  
+`if [ -z "$ppp" ]; then`    
+        `pptpsetup --create vpn1 --server 172.0.11.230 --username root --password casa --start`   
+        `route add -net 172.0.20.0/24 gw 172.16.0.1`   
+        `echo "$time start vpn connection" >> /var/log/vpn.log`    
 `fi`
