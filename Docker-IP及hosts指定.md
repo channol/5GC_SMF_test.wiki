@@ -14,3 +14,21 @@
 `--net : 指定网络模式  `  
 `--ip：指定IP  `  
 `--add-host ：指定往/etc/hosts添加的host`
+
+# 查看容器
+
+启动完容器后，进入容器查看 /etc/hosts
+
+`[root@centos-linux-7 /]# docker exec -it hadoop0 bash`  
+
+`[root@hadoop0 /]# cat /etc/hosts`  
+`127.0.0.1   localhost`  
+`::1 localhost ip6-localhost ip6-loopback`  
+`fe00::0 ip6-localnet`  
+`ff00::0 ip6-mcastprefix`  
+`ff02::1 ip6-allnodes`  
+`ff02::2 ip6-allrouters`  
+`192.168.10.31   hadoop1`  
+`192.168.10.32   hadoop2`  
+`192.168.10.30   hadoop0`  
+`[root@hadoop0 /]# `
