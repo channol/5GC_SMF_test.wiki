@@ -1,3 +1,10 @@
+# clone  
+
+`git clone http://gitlab.casa-systems.com/mobility/smfsm`
+
+# submodule  
+
+`git submodule update --init`
 
 # git pull指定项
 
