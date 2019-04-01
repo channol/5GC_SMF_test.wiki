@@ -10,9 +10,8 @@
 `root@CASA-MOBILE:~/sim-gnb/test# dockerip sim-nssf`  
 `168.35.25.7`  
 `root@CASA-MOBILE:~/sim-gnb/test# dockerip sim-ausf`  
-`168.35.25.5`  
-`root@CASA-MOBILE:~/sim-gnb/test# dockerip amf-n2mgr`  
-`168.35.25.13` 
-`root@CASA-MOBILE:~/sim-gnb/test# dockerip amf-uemgr`  
+`168.35.25.5`    
+`root@CASA-MOBILE:~/sim-gnb/test# dockerip amf-n2mgr`    
+`168.35.25.13`   
+`root@CASA-MOBILE:~/sim-gnb/test# dockerip amf-uemgr`    
 `168.35.25.9`  
-
