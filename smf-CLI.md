@@ -68,11 +68,11 @@ Sample Usage:
   smfctl 168.35.25.12 logsim --level debug
 
   Statistics Commands:
-        smfctl 168.35.25.12 stats -i nudm -t cc
-        smfctl 168.35.25.12 stats -i nudm -t msg
-        smfctl 168.35.25.12 stats -i nudm -t err
-        smfctl 168.35.25.12 stats -i nudm -t dbg
-        smfctl 168.35.25.12 stats -i nudm -t msg-rate
+        smfctl 168.35.25.12 stats -i nudm -t cc  
+        smfctl 168.35.25.12 stats -i nudm -t msg  
+        smfctl 168.35.25.12 stats -i nudm -t err  
+        smfctl 168.35.25.12 stats -i nudm -t dbg  
+        smfctl 168.35.25.12 stats -i nudm -t msg-rate  
 
 
   Custom Commands
