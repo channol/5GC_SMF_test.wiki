@@ -45,37 +45,37 @@ Sample Usage:
 
   Show subscriber
 
-  smfctl 11.11.0.9 show -s 12345678901234 -p 5
+  smfctl 168.35.25.12 show -s 12345678901234 -p 5
 
   Create Session
 
-  smfctl 11.11.0.4 create -s 12345678901234 -p 5 -d inet1 -c 1
+  smfctl 168.35.25.12 create -s 12345678901234 -p 5 -d inet1 -c 1
 
   Release Session
 
-  smfctl 11.11.0.4 release -s 12345678901234 -p 5 -d inet1 -c 1
+  smfctl 168.35.25.12 release -s 12345678901234 -p 5 -d inet1 -c 1
 
   Load Test
 
-  smfctl 11.11.0.4 load -s 12345678901234 -p 5 -d inet1 -c 1 -P 33000078901234 -C 20 -H 20 -I 5
+  smfctl 168.35.25.12 load -s 12345678901234 -p 5 -d inet1 -c 1 -P 33000078901234 -C 20 -H 20 -I 5
 
   Change Loglevel of SMF
 
-  smfctl 11.11.0.9 log --level debug
+  smfctl 168.35.25.12 log --level debug
 
   Change Loglevel of a simulator
 
-  smfctl 11.11.0.4 logsim --level debug
+  smfctl 168.35.25.12 logsim --level debug
 
   Statistics Commands:
-        smfctl 11.11.0.9 stats -i nudm -t cc
-        smfctl 11.11.0.9 stats -i nudm -t msg
-        smfctl 11.11.0.9 stats -i nudm -t err
-        smfctl 11.11.0.9 stats -i nudm -t dbg
-        smfctl 11.11.0.9 stats -i nudm -t msg-rate
+        smfctl 168.35.25.12 stats -i nudm -t cc
+        smfctl 168.35.25.12 stats -i nudm -t msg
+        smfctl 168.35.25.12 stats -i nudm -t err
+        smfctl 168.35.25.12 stats -i nudm -t dbg
+        smfctl 168.35.25.12 stats -i nudm -t msg-rate
 
 
   Custom Commands
   using the keyword custom allows any random JSON data to be sent to a specified port, URI path with the specified method.
-        smfctl 11.11.0.9 custom --port 8585 --path /smf-mgmt-svc/v1/config/global --payload '{"procedure_timer":1, "n4":{"t1_timer":1}}' --method PUT
+        smfctl 168.35.25.12 custom --port 8585 --path /smf-mgmt-svc/v1/config/global --payload '{"procedure_timer":1, "n4":{"t1_timer":1}}' --method PUT
 
