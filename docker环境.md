@@ -14,6 +14,12 @@
 `50.206.125.231  gitlab.casa-systems.com`  
 `50.206.125.231  *.gitlab.casa-systems.com`  
 `50.206.125.231  registry.gitlab.casa-systems.com`
+
+新专网地址：  
+
+`172.25.2.42  *.gitlab.casa-systems.com`  
+`172.25.2.42  gitlab.casa-systems.com`  
+`172.25.2.42  registry.gitlab.casa-systems.com`  
  
 同时也可修改windows的hosts，浏览器可访问美国gitlab
 
