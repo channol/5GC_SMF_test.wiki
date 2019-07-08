@@ -11,7 +11,7 @@ root@smfsm:~# cat pptpd.sh
 `time="$(date)"`  
   
 `if [ -z "$ppp" ]; then`    
-        `pptpsetup --create vpn1 --server 172.0.11.230 --username root --password casa --start`   
+        `pptpsetup --create vpn1 --server 172.0.11.230 --username ****** --password ****** --start`   
         `route add -net 172.0.20.0/24 gw 172.16.0.1`   
         `echo "$time start vpn connection" >> /var/log/vpn.log`    
 `fi`
